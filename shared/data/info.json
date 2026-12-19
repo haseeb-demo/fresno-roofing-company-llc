@@ -1,0 +1,84 @@
+{
+  "longitude": -119.7771812,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Fresno+Roofing+Company+LLC/data=!4m7!3m6!1s0x80945f9ba8ae740b:0x45edb5e535b62b88!8m2!3d36.7252179!4d-119.7771812!16s%2Fg%2F11xv9rpplr!19sChIJC3SuqJtflIARiCu2NeW17UU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "5038883554150722440",
+  "title": "Fresno Roofing Company LLC",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "2829 E Hamilton Ave, Fresno, CA 93721",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 532-5258",
+  "plus_code": "P6GF+34 Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.7252179,
+  "longtitude": -119.7771812,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TqYh-DXJYrUOsimema3TXQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=345.39572&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945f9ba8ae740b:0x45edb5e535b62b88",
+  "street_view_url": "",
+  "place_id": "ChIJC3SuqJtflIARiCu2NeW17UU",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "111289653533692361212",
+    "name": "Fresno Roofing Company LLC (Owner)",
+    "link": "https://www.google.com/maps/contrib/111289653533692361212"
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "2829 E Hamilton Ave",
+    "city": "Fresno",
+    "postal_code": "93721",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
